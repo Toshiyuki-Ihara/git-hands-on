@@ -15,4 +15,6 @@
 
 - git switch -c new branch 新しいブランチを作成して切り替える
 
--git log 履歴を確認する
+- git log 履歴を確認する
+
+- git diff 変更差分を見る
